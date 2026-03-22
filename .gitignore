@@ -1,0 +1,9 @@
+node_modules/
+fill-in-the-blank-client/
+fill-in-the-blank-server/
+fill-in-the-blank.wiki/
+fill-in-the-blank-client.wiki/
+fill-in-the-blank-server.wiki/
+test-results/
+playwright-report/
+.env
